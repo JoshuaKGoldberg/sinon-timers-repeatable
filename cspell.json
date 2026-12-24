@@ -1,27 +1,35 @@
 {
-	"dictionaries": ["typescript"],
+	"dictionaries": ["npm", "node", "typescript"],
 	"ignorePaths": [
-		".github",
+		".all-contributorsrc",
+		"/_tmp_*",
 		"CHANGELOG.md",
 		"coverage",
-		"lib",
+		"dist",
 		"node_modules",
 		"pnpm-lock.yaml"
 	],
 	"words": [
 		"Codecov",
+		"JoshuaKGoldberg",
+		"MatteoGabriele",
+		"agentscan",
+		"apexskier",
 		"codespace",
 		"commitlint",
 		"contributorsrc",
 		"conventionalcommits",
 		"knip",
 		"lcov",
-		"markdownlintignore",
-		"npmpackagejsonlintrc",
+		"mshick",
+		"octoguide",
 		"outro",
 		"packagejson",
+		"peakoss",
 		"quickstart",
-		"tsup",
-		"wontfix"
+		"stefanzweifel",
+		"wontfix",
+		"zizmor",
+		"zizmorcore"
 	]
 }
